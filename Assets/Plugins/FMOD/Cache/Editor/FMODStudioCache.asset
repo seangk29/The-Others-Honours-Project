@@ -1,5 +1,55 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8540967544760331660
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Footsteps2
+  m_EditorClassIdentifier: 
+  Path: event:/Footsteps2
+  Guid:
+    Data1: 1115911705
+    Data2: 1274790243
+    Data3: 1595063
+    Data4: -1904403165
+  Banks:
+  - {fileID: 2027891925159374303}
+  - {fileID: 5464610394109908200}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 8016964961031703589}
+  - {fileID: 6174876974359033248}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-7602427663965115752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.strings.bank
+  m_EditorClassIdentifier: 
+  Path: FMOD/Desktop/Alternate Game Honours Project/Desktop/Master.strings.bank
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 639321714609890756
+  FileSizes:
+  - Name: 
+    Value: 1030
+  Exists: 1
 --- !u!114 &-7511930591675273282
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20,6 +70,42 @@ MonoBehaviour:
   - Name: 
     Value: 834
   Exists: 1
+--- !u!114 &-4229824885990279883
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.assets.bank
+  m_EditorClassIdentifier: 
+  Path: FMOD/Desktop/Alternate Game Honours Project/Desktop/Master.assets.bank
+  Name: Master.assets
+  StudioPath: bank:/Master.assets
+  lastModified: 639321714609875926
+  FileSizes: []
+  Exists: 1
+--- !u!114 &-3172852497491934788
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Character/Footsteps.assets.bank
+  m_EditorClassIdentifier: 
+  Path: FMOD/Desktop/Alternate Game Honours Project/Desktop/Character/Footsteps.assets.bank
+  Name: Character/Footsteps.assets
+  StudioPath: bank:/Character/Footsteps.assets
+  lastModified: 639321714610100132
+  FileSizes: []
+  Exists: 1
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -33,21 +119,41 @@ MonoBehaviour:
   m_Name: FMODStudioCache
   m_EditorClassIdentifier: 
   EditorBanks:
-  - {fileID: -7511930591675273282}
-  - {fileID: 6732313942772178556}
-  - {fileID: 6910213733786847899}
+  - {fileID: -7602427663965115752}
+  - {fileID: -4229824885990279883}
+  - {fileID: 2027891925159374303}
+  - {fileID: -3172852497491934788}
+  - {fileID: 5464610394109908200}
   EditorEvents:
-  - {fileID: 4097891239810117753}
+  - {fileID: -8540967544760331660}
   EditorParameters: []
   MasterBanks:
-  - {fileID: 6910213733786847899}
+  - {fileID: 2027891925159374303}
   StringsBanks:
-  - {fileID: -7511930591675273282}
+  - {fileID: -7602427663965115752}
   cacheVersion: 131861
-  cacheTime: 639320967193329539
+  cacheTime: 639321714610100132
   SerializableEventsDict:
   - key: event:/Footsteps
     index: 0
+--- !u!114 &2027891925159374303
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.bank
+  m_EditorClassIdentifier: 
+  Path: FMOD/Desktop/Alternate Game Honours Project/Desktop/Master.bank
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 639321714609688000
+  FileSizes: []
+  Exists: 1
 --- !u!114 &4097891239810117753
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -75,6 +181,48 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &5464610394109908200
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Character/Footsteps.bank
+  m_EditorClassIdentifier: 
+  Path: FMOD/Desktop/Alternate Game Honours Project/Desktop/Character/Footsteps.bank
+  Name: Character/Footsteps
+  StudioPath: bank:/Character/Footsteps
+  lastModified: 639321714609948230
+  FileSizes: []
+  Exists: 1
+--- !u!114 &6174876974359033248
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Footsteps2/WalkRun
+  m_EditorClassIdentifier: 
+  Name: WalkRun
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 491400738
+    data2: 2209909092
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &6732313942772178556
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -110,4 +258,28 @@ MonoBehaviour:
   StudioPath: bank:/Master
   lastModified: 639320967192174897
   FileSizes: []
+  Exists: 1
+--- !u!114 &8016964961031703589
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Footsteps2/Terrain
+  m_EditorClassIdentifier: 
+  Name: Terrain
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 3989218407
+    data2: 3911420638
+  Type: 1
+  IsGlobal: 0
+  Labels: []
   Exists: 1

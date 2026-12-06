@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{bad78194-7395-4a9f-936a-69565dccd50d}">
+		<property name="name">
+			<value>WalkRun</value>
+		</property>
+		<relationship name="folder">
+			<destination>{fb5f9fc8-5dc7-4fc6-8ead-08d40af8f24d}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{f6235e00-b663-4379-a1eb-dd6a42fcab97}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{f6235e00-b663-4379-a1eb-dd6a42fcab97}">
+		<property name="parameterType">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

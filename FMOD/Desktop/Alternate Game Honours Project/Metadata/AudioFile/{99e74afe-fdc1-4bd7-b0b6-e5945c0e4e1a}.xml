@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{99e74afe-fdc1-4bd7-b0b6-e5945c0e4e1a}">
+		<property name="assetPath">
+			<value>Running - Concrete.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>4.4146938775510201</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{cd209aa0-aaf6-49bd-b96f-603845da3f79}</destination>
+		</relationship>
+	</object>
+</objects>

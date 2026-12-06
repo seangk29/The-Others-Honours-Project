@@ -7,11 +7,11 @@ public class FMODFootsteps : MonoBehaviour
     private int materialValue;
     private RaycastHit rh;
     private float distance = 0.3f;
-    private string EventPath = "event:/Footsteps";
+    private string EventPath = "event:/Footsteps2";
     private PARAMETER_ID paramID;
     private PARAMETER_ID paramID2;
     private LayerMask lm;
-    private Rigidbody rb;
+    //private Rigidbody rb;
 
     private void Start()
     {
@@ -21,7 +21,7 @@ public class FMODFootsteps : MonoBehaviour
         paramID2.data1 =
         paramID2.data2 =*/
 
-        rb = GetComponent<Rigidbody>(); 
+        //rb = GetComponent<Rigidbody>(); 
 
         lm = LayerMask.GetMask("Ground");
     }
@@ -31,7 +31,7 @@ public class FMODFootsteps : MonoBehaviour
         MaterialCheck();
 
         EventInstance Run = RuntimeManager.CreateInstance(EventPath);
-        RuntimeManager.AttachInstanceToGameObject(Run, gameObject, rb);
+        RuntimeManager.AttachInstanceToGameObject(Run, transform, GetComponent<Rigidbody>());
 
         Run.setParameterByName("Terrain", materialValue);
         Run.setParameterByName("WalkRun", 1, false);
@@ -48,7 +48,7 @@ public class FMODFootsteps : MonoBehaviour
         MaterialCheck();
 
         EventInstance Walk = RuntimeManager.CreateInstance(EventPath);
-        RuntimeManager.AttachInstanceToGameObject(Walk, gameObject, rb);
+        RuntimeManager.AttachInstanceToGameObject(Walk, transform, GetComponent<Rigidbody>());
 
         Walk.setParameterByName("Terrain", materialValue);
         Walk.setParameterByName("WalkRun", 1, false);

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{3856bdca-f209-4bb1-972f-77da14d55150}">
+		<property name="assetPath">
+			<value>Footsteps - Snow.mp3</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>6.2693877551020405</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{cd209aa0-aaf6-49bd-b96f-603845da3f79}</destination>
+		</relationship>
+	</object>
+</objects>

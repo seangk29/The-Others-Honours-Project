@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="BankFolder" id="{113d6eb0-a656-4e4c-afa5-d3e14ef6c7e1}">
+		<property name="name">
+			<value>Character</value>
+		</property>
+		<relationship name="folder">
+			<destination>{2cc6855e-fc86-44a7-a03a-d73fbc75df5b}</destination>
+		</relationship>
+	</object>
+</objects>
