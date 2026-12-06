@@ -50,6 +50,7 @@ public class PlayerController : MonoBehaviour
     private EnemyController enemy;
 
     public GameObject currentNoise;
+
     #endregion
 
     #region Start Up
@@ -95,6 +96,9 @@ public class PlayerController : MonoBehaviour
         playersState.SetPlayerMovementState(lateralState);
 
 
+       
+
+
         //Control Airborn State
         if (!isGrounded && characterController.velocity.y > 0f)
         {
@@ -119,11 +123,14 @@ public class PlayerController : MonoBehaviour
         {
             soundDetection = 6f;
             enemy.playerHasBeenFound = 1f;
+
         }
         else if (!isMovementInput)
         {
             soundDetection = 0f;
             enemy.playerHasBeenFound = 1f;
+
+          
         }
 
 

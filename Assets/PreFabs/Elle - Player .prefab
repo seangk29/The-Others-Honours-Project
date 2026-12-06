@@ -10,8 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 6651156513433104018}
   - component: {fileID: 8480334146508782981}
-  - component: {fileID: 758113502500004810}
   - component: {fileID: 5450315660529405075}
+  - component: {fileID: -4799426553583506731}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -85,14 +85,6 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
---- !u!81 &758113502500004810
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3357837051996858912}
-  m_Enabled: 1
 --- !u!114 &5450315660529405075
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -137,6 +129,20 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
+--- !u!114 &-4799426553583506731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3357837051996858912}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  nonRigidbodyVelocity: 0
+  attenuationObject: {fileID: 0}
 --- !u!1 &3659407929965665693
 GameObject:
   m_ObjectHideFlags: 0
@@ -1381,6 +1387,7 @@ MonoBehaviour:
   lookSenseV: 0.33
   lookLimitV: 70
   currentNoise: {fileID: 0}
+  FMODTest: {fileID: 0}
 --- !u!114 &3816227821957505264
 MonoBehaviour:
   m_ObjectHideFlags: 0
