@@ -13,6 +13,8 @@ public class PlayerController : MonoBehaviour
     public Camera cam;
     public GameObject noisePrefab;
 
+    public GameObject[] fmodSFXs;
+
     [Header("Base Movement")]
     public float runAcceleration;
     public float runSpeed;
@@ -103,37 +105,133 @@ public class PlayerController : MonoBehaviour
         if (!isGrounded && characterController.velocity.y > 0f)
         {
             playersState.SetPlayerMovementState(PlayerMovementState.Jumping);
+
+
         }
         else if (!isGrounded && characterController.velocity.y <= 0f)
         {
             playersState.SetPlayerMovementState(PlayerMovementState.Falling);
         }
 
-        if (isSprinting)
+        switch (lateralState)
         {
-            soundDetection = 10f;
-            enemy.playerHasBeenFound = 0f;
-        }
-        else if (isCrouching && isMovementInput)
-        {
-            soundDetection = 4f;
-            enemy.playerHasBeenFound = 2f;
-        }
-        else if (isMovementInput)
-        {
-            soundDetection = 6f;
-            enemy.playerHasBeenFound = 1f;
+            case PlayerMovementState.Idle:
+                {
+                    soundDetection = 0f;
+                    enemy.playerHasBeenFound = 1f;
 
+                    //Walk - Concrete
+                    fmodSFXs[0].SetActive(false);
+
+                    //Run - Concrete
+                    fmodSFXs[1].SetActive(false);
+
+                }
+
+                break;
+            case PlayerMovementState.Running:
+                {
+                    if (isMovementInput && isGrounded)
+                    {
+                        soundDetection = 6f;
+                        enemy.playerHasBeenFound = 1f;
+
+                        //Walk - Concrete
+                        fmodSFXs[0].SetActive(true);
+
+                        //Run - Concrete
+                        fmodSFXs[1].SetActive(false);
+                    }
+                    else
+                    {
+                        //Walk - Concrete
+                        fmodSFXs[0].SetActive(false);
+
+                        //Run - Concrete
+                        fmodSFXs[1].SetActive(false);
+                    }
+                    
+                    
+                }
+                break;
+            case PlayerMovementState.Sprinting:
+                {
+                    if (isMovementInput && isGrounded)
+                    {
+                        soundDetection = 10f;
+                        enemy.playerHasBeenFound = 0f;
+
+                        //Run - Concrete
+                        fmodSFXs[1].SetActive(true);
+
+                        //Walk - Concrete
+                        fmodSFXs[0].SetActive(false);
+                    }
+                    else
+                    {
+                        //Walk - Concrete
+                        fmodSFXs[0].SetActive(false);
+
+                        //Run - Concrete
+                        fmodSFXs[1].SetActive(false);
+                    }
+
+
+                }
+                break;
+            case PlayerMovementState.Jumping:
+                {
+                    //Walk - Concrete
+                    fmodSFXs[0].SetActive(false);
+
+                    //Run - Concrete
+                    fmodSFXs[1].SetActive(false);
+
+                }
+                break;
+            case PlayerMovementState.Falling:
+                {
+
+                    //Walk - Concrete
+                    fmodSFXs[0].SetActive(false);
+
+                    //Run - Concrete
+                    fmodSFXs[1].SetActive(false);
+
+
+                }
+                break;
+            case PlayerMovementState.Crouching:
+                {
+                    if (isMovementInput)
+                    {
+                        soundDetection = 4f;
+                        enemy.playerHasBeenFound = 2f;
+
+                        //Walk - Concrete
+                        fmodSFXs[0].SetActive(true);
+
+                        //Run - Concrete
+                        fmodSFXs[1].SetActive(false);
+                    }
+
+                    else if (!isMovementInput)
+                    {
+                        soundDetection = 0f;
+                        enemy.playerHasBeenFound = 1f;
+
+                        //Walk - Concrete
+                        fmodSFXs[0].SetActive(false);
+
+                        //Run - Concrete
+                        fmodSFXs[1].SetActive(false);
+                    }
+
+
+                }
+                break;
         }
-        else if (!isMovementInput)
-        {
-            soundDetection = 0f;
-            enemy.playerHasBeenFound = 1f;
-
-          
-        }
-
-
+        
 
         if (enemy.state == EnemyState.InvestigateNoise && createNoiseTarget == true)
         {

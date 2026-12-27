@@ -19,8 +19,8 @@ MonoBehaviour:
     Data3: 1595063
     Data4: -1904403165
   Banks:
-  - {fileID: 2027891925159374303}
   - {fileID: 5464610394109908200}
+  - {fileID: 2027891925159374303}
   IsStream: 1
   Is3D: 1
   IsOneShot: 1
@@ -45,10 +45,10 @@ MonoBehaviour:
   Path: FMOD/Desktop/Alternate Game Honours Project/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639321714609890756
+  lastModified: 639340098504993419
   FileSizes:
   - Name: 
-    Value: 1030
+    Value: 1264
   Exists: 1
 --- !u!114 &-7511930591675273282
 MonoBehaviour:
@@ -85,9 +85,36 @@ MonoBehaviour:
   Path: FMOD/Desktop/Alternate Game Honours Project/Desktop/Master.assets.bank
   Name: Master.assets
   StudioPath: bank:/Master.assets
-  lastModified: 639321714609875926
+  lastModified: 639340098504978349
   FileSizes: []
   Exists: 1
+--- !u!114 &-3924677463016743230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Run - Snow
+  m_EditorClassIdentifier: 
+  Path: event:/Run - Snow
+  Guid:
+    Data1: 373614651
+    Data2: 1245582741
+    Data3: 1884283800
+    Data4: -485332622
+  Banks:
+  - {fileID: 5464610394109908200}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-3172852497491934788
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -103,9 +130,36 @@ MonoBehaviour:
   Path: FMOD/Desktop/Alternate Game Honours Project/Desktop/Character/Footsteps.assets.bank
   Name: Character/Footsteps.assets
   StudioPath: bank:/Character/Footsteps.assets
-  lastModified: 639321714610100132
+  lastModified: 639340076042921672
   FileSizes: []
   Exists: 1
+--- !u!114 &-482842155712307977
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Walk - Snow
+  m_EditorClassIdentifier: 
+  Path: event:/Walk - Snow
+  Guid:
+    Data1: 700042031
+    Data2: 1164604253
+    Data3: 1496177576
+    Data4: 379096768
+  Banks:
+  - {fileID: 5464610394109908200}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -126,16 +180,58 @@ MonoBehaviour:
   - {fileID: 5464610394109908200}
   EditorEvents:
   - {fileID: -8540967544760331660}
+  - {fileID: -482842155712307977}
+  - {fileID: -3924677463016743230}
+  - {fileID: 2012612945886162852}
+  - {fileID: 2713795403471748788}
+  - {fileID: 7732646156645900025}
   EditorParameters: []
   MasterBanks:
   - {fileID: 2027891925159374303}
   StringsBanks:
   - {fileID: -7602427663965115752}
   cacheVersion: 131861
-  cacheTime: 639321714610100132
+  cacheTime: 639340098504993419
   SerializableEventsDict:
-  - key: event:/Footsteps
+  - key: event:/Footsteps2
     index: 0
+  - key: event:/Walk - Snow
+    index: 1
+  - key: event:/Run - Snow
+    index: 2
+  - key: event:/Walk - Concrete
+    index: 3
+  - key: event:/Run - Concrete
+    index: 4
+  - key: event:/Chase
+    index: 5
+--- !u!114 &2012612945886162852
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Walk - Concrete
+  m_EditorClassIdentifier: 
+  Path: event:/Walk - Concrete
+  Guid:
+    Data1: 1575192934
+    Data2: 1308167427
+    Data3: 1734783404
+    Data4: 415045078
+  Banks:
+  - {fileID: 5464610394109908200}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &2027891925159374303
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -151,9 +247,36 @@ MonoBehaviour:
   Path: FMOD/Desktop/Alternate Game Honours Project/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639321714609688000
+  lastModified: 639340098496505939
   FileSizes: []
   Exists: 1
+--- !u!114 &2713795403471748788
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Run - Concrete
+  m_EditorClassIdentifier: 
+  Path: event:/Run - Concrete
+  Guid:
+    Data1: -1492232075
+    Data2: 1242700595
+    Data3: 1786757267
+    Data4: 1376445537
+  Banks:
+  - {fileID: 5464610394109908200}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &4097891239810117753
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -196,7 +319,7 @@ MonoBehaviour:
   Path: FMOD/Desktop/Alternate Game Honours Project/Desktop/Character/Footsteps.bank
   Name: Character/Footsteps
   StudioPath: bank:/Character/Footsteps
-  lastModified: 639321714609948230
+  lastModified: 639340076041621462
   FileSizes: []
   Exists: 1
 --- !u!114 &6174876974359033248
@@ -259,6 +382,33 @@ MonoBehaviour:
   lastModified: 639320967192174897
   FileSizes: []
   Exists: 1
+--- !u!114 &7732646156645900025
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Chase
+  m_EditorClassIdentifier: 
+  Path: event:/Chase
+  Guid:
+    Data1: 1024484737
+    Data2: 1091968261
+    Data3: 1769070752
+    Data4: -669704138
+  Banks:
+  - {fileID: 2027891925159374303}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &8016964961031703589
 MonoBehaviour:
   m_ObjectHideFlags: 0
